@@ -1,7 +1,7 @@
 # isotropic-initializable
 
 [![npm version](https://img.shields.io/npm/v/isotropic-initializable.svg)](https://www.npmjs.com/package/isotropic-initializable)
-[![License](https://img.shields.io/npm/l/isotropic-initializable.svg)](https://github.com/ibi-group/isotropic-initializable/blob/main/LICENSE)
+[![License](https://img.shields.io/npm/l/isotropic-initializable.svg)](https://github.com/ibi-group/isotropic-initializable/blob/main/LICENSE.md)
 ![](https://img.shields.io/badge/tests-passing-brightgreen.svg)
 ![](https://img.shields.io/badge/coverage-100%25-brightgreen.svg)
 
